@@ -137,12 +137,13 @@ function ai4sciRenderStatsTable(root, config) {
     .then((stats) => {
       const entries = Object.entries(stats[config.dataKey] || {})
         .sort((a, b) => a[0].localeCompare(b[0]));
+      const display = stats[config.dataKey + "_display"] || {};
       const rows = entries
         .map(
           ([key, count]) => `
             <tr>
               <td><code>${ai4sciEscapeHtml(key)}</code></td>
-              <td>${ai4sciEscapeHtml(count)}</td>
+              <td>${ai4sciEscapeHtml(display[key] ?? count)}</td>
             </tr>
           `
         )
@@ -724,7 +725,7 @@ function renderHomepageDomainViz() {
               <div class="ai4sci-domain-bar-track">
                 <div class="ai4sci-domain-bar-fill" style="width: ${(count / maxCount * 100).toFixed(0)}%"></div>
               </div>
-              <span class="ai4sci-domain-bar-count">{{DOMAIN_TASK_COUNT}}</span>
+              <span class="ai4sci-domain-bar-count">${ai4sciEscapeHtml((stats.public_domain_counts_display || {})[domain] ?? count)}</span>
             </div>
           `).join("")}
         </div>

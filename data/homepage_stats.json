@@ -37,5 +37,21 @@
  "benchmark_dataset": "Apexintelligence-AI/ASI-Bench-seed42",
  "benchmark_dataset_revision": "f11a199f71fb4b854ac43a1bf548d5df519141a9",
  "benchmark_task_ids_sha256": "78d256bcef513eeb978943a28f3b2758193f767b79b577282197c7af2a5f2c36",
- "generated_at": "2026-09-05T08:01:06+00:00"
+ "generated_at": "2026-09-05T08:01:06+00:00",
+ "public_domain_counts_display": {
+  "astronomy": "{{N}}",
+  "biology": "{{N}}",
+  "biostat": "{{N}}",
+  "chemistry": "{{N}}",
+  "computer_science": "{{N}}",
+  "earth_science": "{{N}}",
+  "electrical_engineering": "{{N}}",
+  "materials": "{{N}}",
+  "math": "{{N}}",
+  "physics": "{{N}}",
+  "robotics": "{{N}}"
+ },
+ "public_status_counts_display": {
+  "final": "{{N}}"
+ }
 }

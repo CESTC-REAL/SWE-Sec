@@ -37,18 +37,25 @@ deployment.
    |---|---|
    | `{{TASK_COUNT}}` | number of public tasks |
    | `{{DOMAIN_COUNT}}` | number of task domains |
-   | `{{DOMAIN_TASK_COUNT}}` | tasks per domain |
+   | `{{N}}` | tasks in one domain / status row (one entry per key in `public_domain_counts_display` and `public_status_counts_display`) |
    | `{{FEATURED_COUNT}}` | featured cards on the homepage |
    | `{{RESULT_COUNT}}` | ranked leaderboard results |
    | `{{ADAPTER_COUNT}}` | built-in adapters |
    | `{{REVIEW_TASK_COUNT}}`, `{{REVIEW_RUN_COUNT}}` | review-snapshot scope |
 
    The numeric data behind the charts stays intact so the leaderboard and the
-   domain chart still render; only the visible counts are placeholders.
+   domain chart still render; only the visible counts are placeholders. Each
+   `*_display` map in `data/homepage_stats.json` carries the value that is
+   actually printed, so a per-row number can be filled in without touching
+   the numeric map that drives the bar geometry.
 4. **Navigation** — the sidebar is flattened to one level: every second-level
    entry is gone and each group (Tasks, Run SWE-Sec, Contribute, About) is a
    single direct link.
-5. **Provenance** — canonical / `og:url` point at this deployment, the site
+5. **Upstream fixes** — two defects inherited from the reference site are
+   repaired: the task-status page pointed one directory too high at its
+   data file (so the section never rendered), and the per-domain/per-status
+   counters are now read from a display map instead of a hardcoded token.
+6. **Provenance** — canonical / `og:url` point at this deployment, the site
    chrome links to this repository, and links that pin *task code* to a
    specific upstream commit still point at `apexin-ai/ASI-Bench`, where that
    code actually lives. The original owner's Google Analytics block was
