@@ -1,0 +1,41 @@
+{
+  "task_count": 60,
+  "domain_count": 11,
+  "public_task_count": 60,
+  "public_domain_count": 11,
+  "public_status_counts": {
+    "final": 60
+  },
+  "public_domain_counts": {
+    "astronomy": 3,
+    "biology": 6,
+    "biostat": 1,
+    "chemistry": 6,
+    "computer_science": 9,
+    "earth_science": 4,
+    "electrical_engineering": 2,
+    "materials": 2,
+    "math": 12,
+    "physics": 8,
+    "robotics": 7
+  },
+  "prompt_levels": [
+    "b1",
+    "b2",
+    "b3",
+    "b4"
+  ],
+  "adapter_count": 3,
+  "has_official_leaderboard": false,
+  "has_review_snapshot": true,
+  "review_snapshot_task_count": 3,
+  "review_snapshot_run_count": 12,
+  "public_task_source": "https://github.com/apexin-ai/ASI-Bench",
+  "public_task_source_commit": "f18382f03faf5a30cad903cc6661e159248fdcd8",
+  "public_task_source_commit_date": "2026-08-11",
+  "benchmark_task_set": "seed42",
+  "benchmark_dataset": "Apexintelligence-AI/ASI-Bench-seed42",
+  "benchmark_dataset_revision": "f11a199f71fb4b854ac43a1bf548d5df519141a9",
+  "benchmark_task_ids_sha256": "78d256bcef513eeb978943a28f3b2758193f767b79b577282197c7af2a5f2c36",
+  "generated_at": "2026-09-05T08:01:06+00:00"
+}
