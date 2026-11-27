@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cestc-real.github.io/asi-bench/sitemap.xml
+Sitemap: https://cestc-real.github.io/ASI-Bench/sitemap.xml

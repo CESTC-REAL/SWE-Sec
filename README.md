@@ -2,7 +2,7 @@
 
 Static GitHub Pages deployment of the **ASI-Bench** project site.
 
-Live: **https://cestc-real.github.io/asi-bench/**
+Live: **https://cestc-real.github.io/ASI-Bench/**
 
 ## What this is
 
