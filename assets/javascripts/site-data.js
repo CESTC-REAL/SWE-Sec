@@ -32,7 +32,7 @@ const AI4SCI_SITE_ROOT = (function () {
     return self.replace(/assets\/javascripts\/site-data\.js.*$/, "");
   }
   // Fallback: preserve prior behavior for the known GitHub Pages path.
-  const m = window.location.pathname.match(/^(.*\/Agent-AI4Sci-Bench\/)/);
+  const m = window.location.pathname.match(/^(.*\/SWE-Sec\/)/);
   return (window.location.origin || "") + (m ? m[1] : "/");
 })();
 
@@ -475,7 +475,7 @@ function initHomepageWorkspace() {
   });
 
   const workflowNotes = {
-    task: ["Task", "Parameterized AI4Sci problems define input data, expected artifacts, runtime rules, and scoring contracts."],
+    task: ["Task", "Parameterized SWE-Sec problems define input data, expected artifacts, runtime rules, and scoring contracts."],
     ladder: ["B1-B4", "Methodological guidance is withdrawn from B1 to B3; B4 keeps B3 complete and adds non-essential context."],
     agent: ["Agent", "Each run records the harness, model, configuration, and execution environment used to produce artifacts."],
     scorer: ["Scorer", "Sandboxed checks convert submitted artifacts into task scores, prompt-level slices, and review metadata."],
@@ -532,7 +532,7 @@ function initModernDocsSidebar() {
   scrollwrap.innerHTML = `
     <nav class="ai4sci-docs-nav" aria-label="Documentation navigation">
       <div class="ai4sci-docs-nav-intro">
-        <span>ASI-Bench</span>
+        <span>SWE-Sec</span>
         <strong>Choose what you want to do</strong>
       </div>
       ${link("", "Home")}
@@ -542,7 +542,7 @@ function initModernDocsSidebar() {
         ["tasks/domains/", "Domain Coverage"],
         ["tasks/status/", "Release Policy"],
       ])}
-      ${group("Run ASI-Bench", ["getting-started/", "docs/submission/"], [
+      ${group("Run SWE-Sec", ["getting-started/", "docs/submission/"], [
         ["getting-started/", "Quick Start"],
         ["getting-started/installation/", "Installation"],
         ["getting-started/run-one-task/", "Run Your First Task"],
@@ -555,7 +555,7 @@ function initModernDocsSidebar() {
       ${link("contribute/", "Contribution Guide")}
       ${link("leaderboard/", "Leaderboard")}
       ${group("About", ["overview/", "paper/", "faq/", "news/"], [
-        ["overview/", "About ASI-Bench"],
+        ["overview/", "About SWE-Sec"],
         ["paper/", "Paper & Citation"],
         ["faq/", "FAQ"],
         ["news/", "Release Notes"],
@@ -727,12 +727,12 @@ function renderHomepageDomainViz() {
               <div class="ai4sci-domain-bar-track">
                 <div class="ai4sci-domain-bar-fill" style="width: ${(count / maxCount * 100).toFixed(0)}%"></div>
               </div>
-              <span class="ai4sci-domain-bar-count">${count}</span>
+              <span class="ai4sci-domain-bar-count">{{DOMAIN_TASK_COUNT}}</span>
             </div>
           `).join("")}
         </div>
         <p class="ai4sci-meta-note" style="text-align:center;margin-top:1.2rem;">
-          ${stats.public_task_count} benchmark tasks across ${stats.public_domain_count} domains.
+          {{TASK_COUNT}} benchmark tasks across {{DOMAIN_COUNT}} domains.
         </p>
       `;
     })

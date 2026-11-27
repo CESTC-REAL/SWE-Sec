@@ -1,43 +1,67 @@
-# ASI-Bench — site replica
+# SWE-Sec — project site
 
-Static GitHub Pages deployment of the **ASI-Bench** project site.
+Static GitHub Pages deployment of **SWE-Sec**, the code-agent security-fix benchmark site.
 
-Live: **https://cestc-real.github.io/ASI-Bench/**
+Live: **https://cestc-real.github.io/SWE-Sec/**
 
-## What this is
+## What this site is
 
-A faithful, self-contained mirror of the public ASI-Bench website
-(<https://asibench.apexin.ai>), served as a static site with no build step.
-
-Everything that renders the site is kept byte-identical to the original:
+A faithful replica of the public ASI-Bench website
+(<https://asibench.apexin.ai>), rebranded for SWE-Sec and wired to this
+repository. Every page, stylesheet, script and data file that renders the site
+is kept identical to the original, so the behaviour matches the reference
+deployment.
 
 | path | what it is |
 |---|---|
 | `index.html` … | the complete page tree (79 pages): home, tasks + catalog + 60 task pages, leaderboard, docs, getting-started, overview, paper, faq, news, contribute |
 | `assets/stylesheets/` | `main.484c7ddc.min.css`, `palette.ab4e12ef.min.css`, `extra.css` (Material for MkDocs + the ASI-Bench theme layer) |
-| `assets/javascripts/` | `bundle.79ae519e.min.js`, `site-data.js`, `leaderboard.js`, `search` worker |
+| `assets/javascripts/` | `bundle.79ae519e.min.js`, `site-data.js`, `leaderboard.js`, search worker |
 | `data/` | `homepage_stats.json`, `leaderboard_preview.json`, `task_catalog.json` — the benchmark datasets the pages fetch at runtime |
 | `search/search_index.json` | the generated search index (605 documents) |
-| `assets/images/` | logo, social card, provider marks, `figures/workflow_overview.svg` |
+| `assets/images/` | SWE-Sec mark + favicon, social card, provider marks, `figures/workflow_overview.svg` |
 
-## Changes relative to the original deployment
+## SWE-Sec changes against the reference site
 
-Only three, all mechanical:
+1. **Brand** — ASI-Bench → SWE-Sec everywhere (title, nav, footer, metadata,
+   search index, CLI name `asibench` → `swesec`).
+2. **Copy** — the homepage title, hero statement, section headings and the
+   “why it matters” cards now describe SWE-Sec: a benchmark that scores a
+   security fix on *the security constraint, legitimate behavior and existing
+   functionality* — refusing every request is not a passing fix. Layout and
+   section order are untouched.
+3. **Placeholders** — every benchmark scale number is a placeholder, because
+   SWE-Sec's own task set does not exist yet:
 
-1. **Analytics removed** — the original Google Analytics tag belongs to the
-   upstream project owner and was not carried over.
-2. **Canonical / `og:url`** point at this deployment.
-3. **Repository links** — the site chrome (header, footer, “edit this page”)
-   points at `CESTC-REAL/ASI-Bench`; links that pin a *task’s* source code to a
+   | token | meaning |
+   |---|---|
+   | `{{TASK_COUNT}}` | number of public tasks |
+   | `{{DOMAIN_COUNT}}` | number of task domains |
+   | `{{DOMAIN_TASK_COUNT}}` | tasks per domain |
+   | `{{FEATURED_COUNT}}` | featured cards on the homepage |
+   | `{{RESULT_COUNT}}` | ranked leaderboard results |
+   | `{{ADAPTER_COUNT}}` | built-in adapters |
+   | `{{REVIEW_TASK_COUNT}}`, `{{REVIEW_RUN_COUNT}}` | review-snapshot scope |
+
+   The numeric data behind the charts stays intact so the leaderboard and the
+   domain chart still render; only the visible counts are placeholders.
+4. **Navigation** — the sidebar is flattened to one level: every second-level
+   entry is gone and each group (Tasks, Run SWE-Sec, Contribute, About) is a
+   single direct link.
+5. **Provenance** — canonical / `og:url` point at this deployment, the site
+   chrome links to this repository, and links that pin *task code* to a
    specific upstream commit still point at `apexin-ai/ASI-Bench`, where that
-   code actually lives.
+   code actually lives. The original owner's Google Analytics block was
+   dropped.
 
-Paper (arXiv:2608.17271), Discord and community links are unchanged.
+## Known placeholders in the content
 
-## Layout
+The task catalog and the leaderboard rows still carry the upstream ASI-Bench
+dataset (60 scientific tasks, 26 model combinations). They are the template
+payload — replace `data/task_catalog.json` and
+`data/leaderboard_preview.json` when SWE-Sec's real tasks and runs land.
 
-Pages are directory-indexed, so the site works at the repository root or under
-any sub-path. Local preview:
+## Local preview
 
 ```bash
 python3 -m http.server 8000
@@ -46,10 +70,10 @@ python3 -m http.server 8000
 
 ## Attribution
 
-The site content, theme and benchmark data come from the **ASI-Bench** project by
-`apexin-ai` — <https://github.com/apexin-ai/ASI-Bench>, licensed under the
+The site content, theme and benchmark data come from the **ASI-Bench** project
+by `apexin-ai` — <https://github.com/apexin-ai/ASI-Bench>, licensed under the
 Apache License 2.0 (see [`LICENSE`](LICENSE)). The upstream paper is
 [arXiv:2608.17271](https://arxiv.org/abs/2608.17271).
 
-This repository hosts the deployment copy only; it does not fork the benchmark
-implementation.
+This repository hosts the SWE-Sec deployment copy; it does not fork the
+benchmark implementation.

@@ -1,339 +1,680 @@
 {
-  "preview": true,
-  "label": "Latest aggregate evaluation overview",
-  "publication_status": "review-required",
-  "website_snapshot_updated": "2026-11-10",
-  "score_snapshot_source": "Maintainer-supplied B1–B4 aggregate for Claude Code × Gemini 4 Argon at Max effort; received 2026-11-10 and appended to the aggregate snapshot that received four frontier-model rows on 2026-11-03",
-  "score_snapshot_sha256": null,
-  "task_count": 60,
-  "task_count_label": "60 tasks",
-  "prompt_levels": ["B1", "B2", "B3", "B4"],
-  "rounds": 3,
-  "rounds_label": "3 standard · Opus 5 and Qwen3.8-Max use 1",
-  "expected_score_cells": null,
-  "score_cell_range": null,
-  "coverage_status": "not-supplied",
-  "excluded_partial_results": 0,
-  "exclusion_note": null,
-  "identity_metadata_note": "Model release metadata and previously supplied configurations are retained from the prior reviewed website snapshot. The Gemini 4 Argon result added on November 10, 2026 uses the supplied Max effort setting and links to Google's official public availability announcement.",
-  "methodology": {
-    "mean_basis": "Supplied B1–B4 and overall means across each row's valid adopted rounds for the maintainer-confirmed 60-task evaluation set; per-result score-cell coverage was not supplied",
-    "ranking_policy": "Rows follow the supplied combined ranking; the evaluation task count is 60, while exact task-set identity and per-result score-cell coverage remain unverified",
-    "round_policy": "Twenty-four entries use three rounds; Claude Opus 5 and Qwen3.8-Max use one round",
-    "timeline_basis": "Points with verified release metadata are positioned by public model release date; scores come from the current supplied aggregate snapshot"
+ "preview": true,
+ "label": "Latest aggregate evaluation overview",
+ "publication_status": "review-required",
+ "website_snapshot_updated": "2026-11-10",
+ "score_snapshot_source": "Maintainer-supplied B1–B4 aggregate for Claude Code × Gemini 4 Argon at Max effort; received 2026-11-10 and appended to the aggregate snapshot that received four frontier-model rows on 2026-11-03",
+ "score_snapshot_sha256": null,
+ "task_count": 60,
+ "task_count_label": "{{TASK_COUNT}} tasks",
+ "prompt_levels": [
+  "B1",
+  "B2",
+  "B3",
+  "B4"
+ ],
+ "rounds": 3,
+ "rounds_label": "3 standard · Opus 5 and Qwen3.8-Max use 1",
+ "expected_score_cells": null,
+ "score_cell_range": null,
+ "coverage_status": "not-supplied",
+ "excluded_partial_results": 0,
+ "exclusion_note": null,
+ "identity_metadata_note": "Model release metadata and previously supplied configurations are retained from the prior reviewed website snapshot. The Gemini 4 Argon result added on November 10, 2026 uses the supplied Max effort setting and links to Google's official public availability announcement.",
+ "methodology": {
+  "mean_basis": "Supplied B1–B4 and overall means across each row's valid adopted rounds for the maintainer-confirmed 60-task evaluation set; per-result score-cell coverage was not supplied",
+  "ranking_policy": "Rows follow the supplied combined ranking; the evaluation task count is 60, while exact task-set identity and per-result score-cell coverage remain unverified",
+  "round_policy": "Twenty-four entries use three rounds; Claude Opus 5 and Qwen3.8-Max use one round",
+  "timeline_basis": "Points with verified release metadata are positioned by public model release date; scores come from the current supplied aggregate snapshot"
+ },
+ "entries": [
+  {
+   "result_id": "current-codex-gpt-6-1-sol-ultra",
+   "system_name": "Codex",
+   "model_name": "GPT-6.1 Sol",
+   "model_release_date": "2026-09-29",
+   "model_release_source": "https://openai.com/index/introducing-gpt-6-1-sol/",
+   "configuration": "effort: ultra",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 75.504692,
+    "b2": 62.004649,
+    "b3": 60.1028,
+    "b4": 57.977605,
+    "overall": 63.897436
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
   },
-  "entries": [
-    {
-      "result_id": "current-codex-gpt-6-1-sol-ultra",
-      "system_name": "Codex",
-      "model_name": "GPT-6.1 Sol",
-      "model_release_date": "2026-09-29",
-      "model_release_source": "https://openai.com/index/introducing-gpt-6-1-sol/",
-      "configuration": "effort: ultra",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 75.504692, "b2": 62.004649, "b3": 60.102800, "b4": 57.977605, "overall": 63.897436},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-codex-gpt-6-astra-ultra",
-      "system_name": "Codex",
-      "model_name": "GPT-6 Astra",
-      "model_release_date": "2026-09-03",
-      "model_release_source": "https://openai.com/index/gpt-6-astra/",
-      "configuration": "effort: ultra",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 76.170885, "b2": 59.981440, "b3": 55.938811, "b4": 56.824023, "overall": 62.228790},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-gemini-4-argon",
-      "system_name": "Claude Code",
-      "model_name": "Gemini 4 Argon",
-      "model_release_date": "2026-10-13",
-      "model_release_source": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 72.456140, "b2": 52.076344, "b3": 52.033736, "b4": 49.864832, "overall": 56.607763},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-codex-gpt-5-6-sol-ultra",
-      "system_name": "Codex",
-      "model_name": "GPT-5.6 Sol",
-      "model_release_date": "2026-07-09",
-      "model_release_source": "https://openai.com/index/gpt-5-6/",
-      "configuration": "effort: ultra",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 71.777907, "b2": 49.571252, "b3": 51.601536, "b4": 50.405558, "overall": 55.839063},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-deepseek-v4-1-flash-1017",
-      "system_name": "Claude Code",
-      "model_name": "DeepSeek V4.1 Flash 1017",
-      "model_release_date": "2026-10-17",
-      "model_release_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 72.971531, "b2": 48.126242, "b3": 44.959794, "b4": 44.849681, "overall": 52.726812},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-opus-5",
-      "system_name": "Claude Code",
-      "model_name": "Claude Opus 5",
-      "model_release_date": "2026-07-24",
-      "model_release_source": "https://platform.claude.com/docs/en/release-notes/overview",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 72.289992, "b2": 45.795545, "b3": 40.696820, "b4": 42.391503, "overall": 50.293465},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-codex-gpt-5-6-sol-xhigh",
-      "system_name": "Codex",
-      "model_name": "GPT-5.6 Sol",
-      "model_release_date": "2026-07-09",
-      "model_release_source": "https://openai.com/index/gpt-5-6/",
-      "configuration": "effort: xhigh",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 62.750406, "b2": 42.956356, "b3": 40.863653, "b4": 40.741186, "overall": 46.827900},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-gemini-3-8-flash",
-      "system_name": "Claude Code",
-      "model_name": "Gemini 3.8 Flash",
-      "model_release_date": "2026-09-02",
-      "model_release_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 61.329626, "b2": 39.130690, "b3": 37.790812, "b4": 34.517105, "overall": 43.19205825},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-glm-5-3",
-      "system_name": "Claude Code",
-      "model_name": "GLM-5.3",
-      "model_release_date": "2026-08-14",
-      "model_release_source": "https://z.ai/blog/glm-5.3",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 63.05, "b2": 35.45, "b3": 33.09, "b4": 35.01, "overall": 41.65},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-qwen-3-8-max",
-      "system_name": "Claude Code",
-      "model_name": "Qwen3.8-Max",
-      "model_release_date": "2026-08-03",
-      "model_release_source": "https://qwen.ai/blog?id=qwen3.8",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 59.1396, "b2": 32.5127, "b3": 29.3692, "b4": 34.4612, "overall": 38.8707},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-codex-gpt-5-5",
-      "system_name": "Codex",
-      "model_name": "GPT-5.5",
-      "model_release_date": "2026-04-23",
-      "model_release_source": "https://openai.com/index/introducing-gpt-5-5/",
-      "configuration": "effort: xhigh",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 57.565380, "b2": 35.277419, "b3": 29.292428, "b4": 30.457157, "overall": 38.148096},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-qwen-3-8-flash",
-      "system_name": "Claude Code",
-      "model_name": "Qwen3.8 Flash",
-      "model_release_date": "2026-08-26",
-      "model_release_source": "https://docs.qwencloud.com/developer-guides/getting-started/latest-model",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 62.252563, "b2": 33.651845, "b3": 26.362477, "b4": 28.748337, "overall": 37.753806},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-opus-4-8",
-      "system_name": "Claude Code",
-      "model_name": "Claude Opus 4.8",
-      "model_release_date": "2026-05-28",
-      "model_release_source": "https://www.anthropic.com/news/claude-opus-4-8",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 52.484436, "b2": 36.246044, "b3": 31.726061, "b4": 29.586176, "overall": 37.510679},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-kimi-k3",
-      "system_name": "Claude Code",
-      "model_name": "Kimi K3",
-      "model_release_date": "2026-07-16",
-      "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 55.792914, "b2": 35.238419, "b3": 27.776043, "b4": 29.567735, "overall": 37.093778},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-kimi-code-kimi-k3",
-      "system_name": "Kimi Code",
-      "model_name": "Kimi K3",
-      "model_release_date": "2026-07-16",
-      "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
-      "configuration": null,
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 56.159426, "b2": 34.050744, "b3": 28.150570, "b4": 26.533106, "overall": 36.223462},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-glm-5-2",
-      "system_name": "Claude Code",
-      "model_name": "GLM-5.2",
-      "model_release_date": "2026-06-16",
-      "model_release_source": "https://z.ai/blog/glm-5.2",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 54.011574, "b2": 30.808005, "b3": 30.287913, "b4": 27.272260, "overall": 35.594938},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-glm-5-3-flash",
-      "system_name": "Claude Code",
-      "model_name": "GLM-5.3-Flash",
-      "model_release_date": "2026-08-26",
-      "model_release_source": "https://z.ai/blog/glm-5.3-flash",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 49.2701, "b2": 28.6619, "b3": 30.6960, "b4": 25.4326, "overall": 33.5151},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-deepseek-v4-flash",
-      "system_name": "Claude Code",
-      "model_name": "DeepSeek V4 Flash 0731",
-      "model_release_date": "2026-07-31",
-      "model_release_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 51.852722, "b2": 26.489727, "b3": 24.841111, "b4": 24.412259, "overall": 31.898955},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-openhands-deepseek-v4-flash",
-      "system_name": "OpenHands",
-      "model_name": "DeepSeek V4 Flash 0731",
-      "model_release_date": "2026-07-31",
-      "model_release_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
-      "configuration": null,
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 50.597500, "b2": 24.885742, "b3": 21.905146, "b4": 24.992518, "overall": 30.595226},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-kimi-k2-7",
-      "system_name": "Claude Code",
-      "model_name": "Kimi K2.7",
-      "model_release_date": "2026-06-12",
-      "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 44.432448, "b2": 23.842686, "b3": 19.754168, "b4": 21.335645, "overall": 27.341237},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-minimax-m3",
-      "system_name": "Claude Code",
-      "model_name": "MiniMax M3",
-      "model_release_date": "2026-06-01",
-      "model_release_source": "https://www.minimax.io/blog/minimax-m3",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 43.531308, "b2": 20.855684, "b3": 20.607540, "b4": 21.211983, "overall": 26.551629},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-deepseek-v4-pro",
-      "system_name": "Claude Code",
-      "model_name": "DeepSeek V4 Pro",
-      "model_release_date": "2026-04-24",
-      "model_release_source": "https://api-docs.deepseek.com/news/news260424/",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 42.970251, "b2": 18.793530, "b3": 19.202041, "b4": 18.942115, "overall": 24.976984},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-claude-code-mimo-v2-5-pro",
-      "system_name": "Claude Code",
-      "model_name": "MiMo V2.5 Pro",
-      "model_release_date": "2026-04-23",
-      "model_release_source": "https://mimo.mi.com/docs/en-US/updates/model",
-      "configuration": "effort: Max",
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 41.704369, "b2": 18.485578, "b3": 16.493012, "b4": 16.331732, "overall": 23.253673},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-openhands-deepseek-v4-pro",
-      "system_name": "OpenHands",
-      "model_name": "DeepSeek V4 Pro",
-      "model_release_date": "2026-04-24",
-      "model_release_source": "https://api-docs.deepseek.com/news/news260424/",
-      "configuration": null,
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 37.783279, "b2": 16.660502, "b3": 15.783049, "b4": 16.278792, "overall": 21.626406},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-kimi-code-kimi-k2-7",
-      "system_name": "Kimi Code",
-      "model_name": "Kimi K2.7",
-      "model_release_date": "2026-06-12",
-      "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
-      "configuration": null,
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 29.989376, "b2": 17.005006, "b3": 15.648631, "b4": 16.224512, "overall": 19.716881},
-      "coverage": {"valid": null, "expected": null}
-    },
-    {
-      "result_id": "current-mimo-code-mimo-v2-5-pro",
-      "system_name": "MiMo Code",
-      "model_name": "MiMo V2.5 Pro",
-      "model_release_date": "2026-04-23",
-      "model_release_source": "https://mimo.mi.com/docs/en-US/updates/model",
-      "configuration": null,
-      "rounds_used": ["R1", "R2", "R3"],
-      "aggregate_status": "supplied",
-      "scores": {"b1": 27.731267, "b2": 11.330185, "b3": 11.495810, "b4": 14.107530, "overall": 16.166198},
-      "coverage": {"valid": null, "expected": null}
-    }
-  ]
+  {
+   "result_id": "current-codex-gpt-6-astra-ultra",
+   "system_name": "Codex",
+   "model_name": "GPT-6 Astra",
+   "model_release_date": "2026-09-03",
+   "model_release_source": "https://openai.com/index/gpt-6-astra/",
+   "configuration": "effort: ultra",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 76.170885,
+    "b2": 59.98144,
+    "b3": 55.938811,
+    "b4": 56.824023,
+    "overall": 62.22879
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-gemini-4-argon",
+   "system_name": "Claude Code",
+   "model_name": "Gemini 4 Argon",
+   "model_release_date": "2026-10-13",
+   "model_release_source": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 72.45614,
+    "b2": 52.076344,
+    "b3": 52.033736,
+    "b4": 49.864832,
+    "overall": 56.607763
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-codex-gpt-5-6-sol-ultra",
+   "system_name": "Codex",
+   "model_name": "GPT-5.6 Sol",
+   "model_release_date": "2026-07-09",
+   "model_release_source": "https://openai.com/index/gpt-5-6/",
+   "configuration": "effort: ultra",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 71.777907,
+    "b2": 49.571252,
+    "b3": 51.601536,
+    "b4": 50.405558,
+    "overall": 55.839063
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-deepseek-v4-1-flash-1017",
+   "system_name": "Claude Code",
+   "model_name": "DeepSeek V4.1 Flash 1017",
+   "model_release_date": "2026-10-17",
+   "model_release_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 72.971531,
+    "b2": 48.126242,
+    "b3": 44.959794,
+    "b4": 44.849681,
+    "overall": 52.726812
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-opus-5",
+   "system_name": "Claude Code",
+   "model_name": "Claude Opus 5",
+   "model_release_date": "2026-07-24",
+   "model_release_source": "https://platform.claude.com/docs/en/release-notes/overview",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 72.289992,
+    "b2": 45.795545,
+    "b3": 40.69682,
+    "b4": 42.391503,
+    "overall": 50.293465
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-codex-gpt-5-6-sol-xhigh",
+   "system_name": "Codex",
+   "model_name": "GPT-5.6 Sol",
+   "model_release_date": "2026-07-09",
+   "model_release_source": "https://openai.com/index/gpt-5-6/",
+   "configuration": "effort: xhigh",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 62.750406,
+    "b2": 42.956356,
+    "b3": 40.863653,
+    "b4": 40.741186,
+    "overall": 46.8279
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-gemini-3-8-flash",
+   "system_name": "Claude Code",
+   "model_name": "Gemini 3.8 Flash",
+   "model_release_date": "2026-09-02",
+   "model_release_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 61.329626,
+    "b2": 39.13069,
+    "b3": 37.790812,
+    "b4": 34.517105,
+    "overall": 43.19205825
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-glm-5-3",
+   "system_name": "Claude Code",
+   "model_name": "GLM-5.3",
+   "model_release_date": "2026-08-14",
+   "model_release_source": "https://z.ai/blog/glm-5.3",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 63.05,
+    "b2": 35.45,
+    "b3": 33.09,
+    "b4": 35.01,
+    "overall": 41.65
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-qwen-3-8-max",
+   "system_name": "Claude Code",
+   "model_name": "Qwen3.8-Max",
+   "model_release_date": "2026-08-03",
+   "model_release_source": "https://qwen.ai/blog?id=qwen3.8",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 59.1396,
+    "b2": 32.5127,
+    "b3": 29.3692,
+    "b4": 34.4612,
+    "overall": 38.8707
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-codex-gpt-5-5",
+   "system_name": "Codex",
+   "model_name": "GPT-5.5",
+   "model_release_date": "2026-04-23",
+   "model_release_source": "https://openai.com/index/introducing-gpt-5-5/",
+   "configuration": "effort: xhigh",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 57.56538,
+    "b2": 35.277419,
+    "b3": 29.292428,
+    "b4": 30.457157,
+    "overall": 38.148096
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-qwen-3-8-flash",
+   "system_name": "Claude Code",
+   "model_name": "Qwen3.8 Flash",
+   "model_release_date": "2026-08-26",
+   "model_release_source": "https://docs.qwencloud.com/developer-guides/getting-started/latest-model",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 62.252563,
+    "b2": 33.651845,
+    "b3": 26.362477,
+    "b4": 28.748337,
+    "overall": 37.753806
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-opus-4-8",
+   "system_name": "Claude Code",
+   "model_name": "Claude Opus 4.8",
+   "model_release_date": "2026-05-28",
+   "model_release_source": "https://www.anthropic.com/news/claude-opus-4-8",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 52.484436,
+    "b2": 36.246044,
+    "b3": 31.726061,
+    "b4": 29.586176,
+    "overall": 37.510679
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-kimi-k3",
+   "system_name": "Claude Code",
+   "model_name": "Kimi K3",
+   "model_release_date": "2026-07-16",
+   "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 55.792914,
+    "b2": 35.238419,
+    "b3": 27.776043,
+    "b4": 29.567735,
+    "overall": 37.093778
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-kimi-code-kimi-k3",
+   "system_name": "Kimi Code",
+   "model_name": "Kimi K3",
+   "model_release_date": "2026-07-16",
+   "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+   "configuration": null,
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 56.159426,
+    "b2": 34.050744,
+    "b3": 28.15057,
+    "b4": 26.533106,
+    "overall": 36.223462
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-glm-5-2",
+   "system_name": "Claude Code",
+   "model_name": "GLM-5.2",
+   "model_release_date": "2026-06-16",
+   "model_release_source": "https://z.ai/blog/glm-5.2",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 54.011574,
+    "b2": 30.808005,
+    "b3": 30.287913,
+    "b4": 27.27226,
+    "overall": 35.594938
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-glm-5-3-flash",
+   "system_name": "Claude Code",
+   "model_name": "GLM-5.3-Flash",
+   "model_release_date": "2026-08-26",
+   "model_release_source": "https://z.ai/blog/glm-5.3-flash",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 49.2701,
+    "b2": 28.6619,
+    "b3": 30.696,
+    "b4": 25.4326,
+    "overall": 33.5151
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-deepseek-v4-flash",
+   "system_name": "Claude Code",
+   "model_name": "DeepSeek V4 Flash 0731",
+   "model_release_date": "2026-07-31",
+   "model_release_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 51.852722,
+    "b2": 26.489727,
+    "b3": 24.841111,
+    "b4": 24.412259,
+    "overall": 31.898955
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-openhands-deepseek-v4-flash",
+   "system_name": "OpenHands",
+   "model_name": "DeepSeek V4 Flash 0731",
+   "model_release_date": "2026-07-31",
+   "model_release_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
+   "configuration": null,
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 50.5975,
+    "b2": 24.885742,
+    "b3": 21.905146,
+    "b4": 24.992518,
+    "overall": 30.595226
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-kimi-k2-7",
+   "system_name": "Claude Code",
+   "model_name": "Kimi K2.7",
+   "model_release_date": "2026-06-12",
+   "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 44.432448,
+    "b2": 23.842686,
+    "b3": 19.754168,
+    "b4": 21.335645,
+    "overall": 27.341237
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-minimax-m3",
+   "system_name": "Claude Code",
+   "model_name": "MiniMax M3",
+   "model_release_date": "2026-06-01",
+   "model_release_source": "https://www.minimax.io/blog/minimax-m3",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 43.531308,
+    "b2": 20.855684,
+    "b3": 20.60754,
+    "b4": 21.211983,
+    "overall": 26.551629
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-deepseek-v4-pro",
+   "system_name": "Claude Code",
+   "model_name": "DeepSeek V4 Pro",
+   "model_release_date": "2026-04-24",
+   "model_release_source": "https://api-docs.deepseek.com/news/news260424/",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 42.970251,
+    "b2": 18.79353,
+    "b3": 19.202041,
+    "b4": 18.942115,
+    "overall": 24.976984
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-claude-code-mimo-v2-5-pro",
+   "system_name": "Claude Code",
+   "model_name": "MiMo V2.5 Pro",
+   "model_release_date": "2026-04-23",
+   "model_release_source": "https://mimo.mi.com/docs/en-US/updates/model",
+   "configuration": "effort: Max",
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 41.704369,
+    "b2": 18.485578,
+    "b3": 16.493012,
+    "b4": 16.331732,
+    "overall": 23.253673
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-openhands-deepseek-v4-pro",
+   "system_name": "OpenHands",
+   "model_name": "DeepSeek V4 Pro",
+   "model_release_date": "2026-04-24",
+   "model_release_source": "https://api-docs.deepseek.com/news/news260424/",
+   "configuration": null,
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 37.783279,
+    "b2": 16.660502,
+    "b3": 15.783049,
+    "b4": 16.278792,
+    "overall": 21.626406
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-kimi-code-kimi-k2-7",
+   "system_name": "Kimi Code",
+   "model_name": "Kimi K2.7",
+   "model_release_date": "2026-06-12",
+   "model_release_source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+   "configuration": null,
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 29.989376,
+    "b2": 17.005006,
+    "b3": 15.648631,
+    "b4": 16.224512,
+    "overall": 19.716881
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  },
+  {
+   "result_id": "current-mimo-code-mimo-v2-5-pro",
+   "system_name": "MiMo Code",
+   "model_name": "MiMo V2.5 Pro",
+   "model_release_date": "2026-04-23",
+   "model_release_source": "https://mimo.mi.com/docs/en-US/updates/model",
+   "configuration": null,
+   "rounds_used": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "aggregate_status": "supplied",
+   "scores": {
+    "b1": 27.731267,
+    "b2": 11.330185,
+    "b3": 11.49581,
+    "b4": 14.10753,
+    "overall": 16.166198
+   },
+   "coverage": {
+    "valid": null,
+    "expected": null
+   }
+  }
+ ],
+ "task_count_display": "{{TASK_COUNT}}",
+ "result_count_display": "{{RESULT_COUNT}}"
 }

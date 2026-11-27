@@ -178,7 +178,7 @@ function ai4sciRenderHomepageCurrentSnapshot(payload, publicStats = null) {
     ${ai4sciRenderStaticScoreChart(complete, true)}
     <footer class="ai4sci-home-compact-board-footer">
       <span>0–100 · higher is better · supplied aggregate results</span>
-      <a href="${ai4sciLeaderboardHref("leaderboard/")}">View all ${ai4sciEscapeHtml(complete.length)} results <span aria-hidden="true">&rarr;</span></a>
+      <a href="${ai4sciLeaderboardHref("leaderboard/")}">View all ${ai4sciEscapeHtml(payload?.result_count_display || complete.length)} results <span aria-hidden="true">&rarr;</span></a>
     </footer>
   `;
 }
@@ -196,7 +196,7 @@ function ai4sciUpdateHomepageLeaderboardMeta(payload) {
   const values = {
     "homepage-leaderboard-task-count": ai4sciPreviewTaskCountLabel(payload),
     "homepage-leaderboard-round-count": ai4sciPreviewRoundsLabel(payload),
-    "homepage-leaderboard-result-count": ai4sciCompletedEntries(payload).length,
+    "homepage-leaderboard-result-count": payload?.result_count_display || ai4sciCompletedEntries(payload).length,
     "homepage-leaderboard-updated": updatedLabel,
   };
   Object.entries(values).forEach(([id, value]) => {
@@ -261,7 +261,7 @@ function ai4sciRenderHomepageBenchmarkFacts(payload, publicStats = null) {
     </dl>
   `;
   const scopeNote = hasEvaluationTaskCount
-    ? `The score snapshot reports ${ai4sciEscapeHtml(payload.task_count)} evaluation tasks; catalog and snapshot versions are tracked separately.`
+    ? `The score snapshot reports ${ai4sciEscapeHtml(payload?.task_count_display || payload.task_count)} evaluation tasks; catalog and snapshot versions are tracked separately.`
     : "Evaluation task count is not included in the supplied score snapshot, so catalog and snapshot scopes are not assumed to match.";
 
   return `
@@ -476,6 +476,8 @@ function ai4sciPreviewRoundsLabel(payload) {
 }
 
 function ai4sciPreviewTaskCountLabel(payload) {
+  const display = payload?.task_count_display;
+  if (display) return String(display);
   const count = Number(payload?.task_count);
   return Number.isFinite(count) && count > 0
     ? String(count)
@@ -925,7 +927,7 @@ function ai4sciRenderStaticScoreChart(entries, compact = false) {
     const suffix = mobile ? "mobile" : "desktop";
     return `
       <svg class="ai4sci-static-chart-svg is-${suffix}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="completed-score-chart-title-${suffix} completed-score-chart-desc-${suffix}">
-        <title id="completed-score-chart-title-${suffix}">ASI-Bench aggregate results by model release date</title>
+        <title id="completed-score-chart-title-${suffix}">SWE-Sec aggregate results by model release date</title>
         <desc id="completed-score-chart-desc-${suffix}">A timeline chart positioning ${plottedEntries.length} supplied aggregate model evaluations by public model release date and overall score.</desc>
         <text x="${margin.left}" y="18" class="ai4sci-static-chart-axis-title">Overall score (0–100)</text>
         <g class="ai4sci-timeline-frontier-key">
@@ -992,12 +994,12 @@ function ai4sciRenderStaticScoreChart(entries, compact = false) {
               <strong class="ai4sci-chart-ranking-score">${ai4sciEscapeHtml(ai4sciPreviewScore(entry.scores?.overall))}</strong>
             </div>
           `).join("")}
-          ${compact && entries.length > rankingEntries.length ? `<div class="ai4sci-chart-ranking-more">Top ${rankingEntries.length} shown · ${entries.length} ranked aggregate results total</div>` : ""}
+          ${compact && entries.length > rankingEntries.length ? `<div class="ai4sci-chart-ranking-more">Top ${rankingEntries.length} shown · {{RESULT_COUNT}} ranked aggregate results total</div>` : ""}
         </figcaption>
       </div>
       <div class="ai4sci-chart-timeline-note">
-        <span><strong>Horizontal axis:</strong> public model release date for ${datedEntries.length} results.</span>
-        <span>Scores are from the current supplied ASI-Bench aggregate snapshot, not the model release day.</span>
+        <span><strong>Horizontal axis:</strong> public model release date for {{RESULT_COUNT}} results.</span>
+        <span>Scores are from the current supplied SWE-Sec aggregate snapshot, not the model release day.</span>
         ${missingReleaseMetadataCount ? `<span>${missingReleaseMetadataCount} ranked result${missingReleaseMetadataCount === 1 ? " is" : "s are"} omitted from the timeline because public release metadata was not supplied.</span>` : ""}
         ${compact && entries.length > 5 ? `<span>${datedEntries.length} of ${entries.length} results are plotted; hover or focus a point for its exact model, harness, and effort.</span>` : ""}
         ${!compact && entries.length > 5 ? `<span class="ai4sci-chart-mobile-note">${datedEntries.length} of ${entries.length} supplied aggregate results are plotted; all are ranked below.</span>` : ""}
