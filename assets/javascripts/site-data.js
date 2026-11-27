@@ -520,14 +520,11 @@ function initModernDocsSidebar() {
   const isActive = (path) => currentPath === path.replace(/\/$/, "") || currentPath === path.replace(/\/$/, "index");
   const groupOpen = (prefixes) => prefixes.some((prefix) => currentPath === prefix.replace(/\/$/, "") || currentPath.startsWith(prefix));
   const link = (path, label) => `<a class="ai4sci-docs-nav-link ${isActive(path) ? "is-active" : ""}" href="${href(path)}">${ai4sciEscapeHtml(label)}</a>`;
-  const group = (title, prefixes, items) => `
-    <details class="ai4sci-docs-nav-group" ${groupOpen(prefixes) ? "open" : ""}>
-      <summary>${ai4sciEscapeHtml(title)}</summary>
-      <div class="ai4sci-docs-nav-group-body">
-        ${items.map(([path, label]) => link(path, label)).join("")}
-      </div>
-    </details>
-  `;
+  const group = (title, prefixes, items) => {
+    const target = items[0][0];
+    const active = prefixes.some((prefix) => currentPath === prefix.replace(/\/$/, "") || currentPath.startsWith(prefix));
+    return `<a class="ai4sci-docs-nav-link ${active ? "is-active" : ""}" href="${href(target)}">${ai4sciEscapeHtml(title)}</a>`;
+  };
 
   scrollwrap.innerHTML = `
     <nav class="ai4sci-docs-nav" aria-label="Documentation navigation">
