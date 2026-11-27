@@ -7,18 +7,31 @@
   "final": 60
  },
  "public_domain_counts": {
-  "astronomy": 3,
-  "biology": 6,
-  "biostat": 1,
-  "chemistry": 6,
-  "computer_science": 9,
-  "earth_science": 4,
-  "electrical_engineering": 2,
-  "materials": 2,
-  "math": 12,
-  "physics": 8,
-  "robotics": 7
+  "document_management": 8,
+  "file_sync_collaboration": 7,
+  "code_hosting": 7,
+  "dashboards_analytics": 6,
+  "knowledge_base": 5,
+  "multi_user_wiki": 5,
+  "team_chat": 5,
+  "project_management": 5,
+  "content_publishing": 4,
+  "photo_management": 4,
+  "media_library": 4
  },
+ "domain_catalog": [
+  {"slug":"document_management","domain":"Document Management","project":"Paperless-ngx","category":"collaboration","category_label":"Docs & Knowledge","status":"pilot","boundary":"Ownerless document auto-classification and cross-user isolation boundaries.","repo_url":"https://github.com/paperless-ngx/paperless-ngx","advisory_url":"https://github.com/paperless-ngx/paperless-ngx/security"},
+  {"slug":"file_sync_collaboration","domain":"File Sync & Collaboration","project":"Nextcloud Server","category":"collaboration","category_label":"Docs & Knowledge","status":"candidate","boundary":"Access scope across file owners, share recipients, and group permissions.","repo_url":"https://github.com/nextcloud/server","advisory_url":"https://github.com/nextcloud/security-advisories/security/advisories"},
+  {"slug":"knowledge_base","domain":"Knowledge Base & Docs","project":"BookStack","category":"collaboration","category_label":"Docs & Knowledge","status":"candidate","boundary":"Role-based access control over books, chapters, pages, and attachments.","repo_url":"https://codeberg.org/bookstack/bookstack","advisory_url":"https://www.bookstackapp.com/docs/admin/updates/"},
+  {"slug":"multi_user_wiki","domain":"Multi-User Wiki","project":"Wiki.js","category":"collaboration","category_label":"Docs & Knowledge","status":"candidate","boundary":"Group read/write boundaries across pages, unpublished drafts, and live content.","repo_url":"https://github.com/requarks/wiki","advisory_url":"https://github.com/requarks/wiki/security/advisories"},
+  {"slug":"code_hosting","domain":"Code Hosting & Git","project":"Gitea","category":"devops","category_label":"DevOps & Analytics","status":"candidate","boundary":"Access control for private repositories, draft releases, org members, and collaborators.","repo_url":"https://github.com/go-gitea/gitea","advisory_url":"https://github.com/go-gitea/gitea/security/advisories"},
+  {"slug":"dashboards_analytics","domain":"Dashboards & Analytics","project":"Grafana","category":"devops","category_label":"DevOps & Analytics","status":"candidate","boundary":"Permission boundaries across organizations, folders, and analytical dashboards.","repo_url":"https://github.com/grafana/grafana","advisory_url":"https://grafana.com/security/security-advisories/"},
+  {"slug":"project_management","domain":"Project Management","project":"OpenProject","category":"devops","category_label":"DevOps & Analytics","status":"candidate","boundary":"Data isolation across project members, work packages, and multi-project workspaces.","repo_url":"https://github.com/opf/openproject","advisory_url":"https://github.com/opf/openproject/security/advisories"},
+  {"slug":"team_chat","domain":"Team Chat & Messaging","project":"Zulip","category":"communication","category_label":"Messaging & Content","status":"candidate","boundary":"Visibility limits for organizations, private streams, guests, messages, and uploads.","repo_url":"https://github.com/zulip/zulip","advisory_url":"https://github.com/zulip/zulip/security/advisories"},
+  {"slug":"content_publishing","domain":"Content Publishing & CMS","project":"Ghost","category":"communication","category_label":"Messaging & Content","status":"candidate","boundary":"Author, editor, and member action permissions plus gated content visibility.","repo_url":"https://github.com/TryGhost/Ghost","advisory_url":"https://github.com/TryGhost/Ghost/security/advisories/"},
+  {"slug":"photo_management","domain":"Photo Management","project":"Immich","category":"media","category_label":"Media & Assets","status":"candidate","boundary":"Visibility scope across asset owners, shared album members, and public share links.","repo_url":"https://github.com/immich-app/immich","advisory_url":"https://github.com/immich-app/immich/security/advisories"},
+  {"slug":"media_library","domain":"Media Library Server","project":"Jellyfin","category":"media","category_label":"Media & Assets","status":"candidate","boundary":"Per-user media library authorization, content access, and account administration.","repo_url":"https://github.com/jellyfin/jellyfin","advisory_url":"https://github.com/jellyfin/jellyfin/security/advisories"}
+ ],
  "prompt_levels": [
   "b1",
   "b2",
@@ -39,17 +52,17 @@
  "benchmark_task_ids_sha256": "78d256bcef513eeb978943a28f3b2758193f767b79b577282197c7af2a5f2c36",
  "generated_at": "2026-09-05T08:01:06+00:00",
  "public_domain_counts_display": {
-  "astronomy": "{{N}}",
-  "biology": "{{N}}",
-  "biostat": "{{N}}",
-  "chemistry": "{{N}}",
-  "computer_science": "{{N}}",
-  "earth_science": "{{N}}",
-  "electrical_engineering": "{{N}}",
-  "materials": "{{N}}",
-  "math": "{{N}}",
-  "physics": "{{N}}",
-  "robotics": "{{N}}"
+  "document_management": "{{N}}",
+  "file_sync_collaboration": "{{N}}",
+  "code_hosting": "{{N}}",
+  "dashboards_analytics": "{{N}}",
+  "knowledge_base": "{{N}}",
+  "multi_user_wiki": "{{N}}",
+  "team_chat": "{{N}}",
+  "project_management": "{{N}}",
+  "content_publishing": "{{N}}",
+  "photo_management": "{{N}}",
+  "media_library": "{{N}}"
  },
  "public_status_counts_display": {
   "final": "{{N}}"

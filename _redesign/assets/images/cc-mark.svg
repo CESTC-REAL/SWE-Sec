@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 56" fill="none" role="img" aria-label="China Electronics Cloud (CC) Mark">
+  <defs>
+    <linearGradient id="cc-left-grad" x1="6" y1="6" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8AB6FF"/>
+      <stop offset="48%" stop-color="#4A8BFF"/>
+      <stop offset="100%" stop-color="#1E5BF0"/>
+    </linearGradient>
+    <linearGradient id="cc-right-grad" x1="34" y1="5" x2="80" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#79ACFF"/>
+      <stop offset="45%" stop-color="#2E72FF"/>
+      <stop offset="100%" stop-color="#1247D6"/>
+    </linearGradient>
+    <linearGradient id="cc-inner-glow" x1="34" y1="16" x2="54" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9D5FF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#165DFF" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <!-- Left interlocking C -->
+  <path
+    d="M44.2 14.3A21.2 21.2 0 1 0 44.2 41.7"
+    stroke="url(#cc-left-grad)"
+    stroke-width="11.2"
+    stroke-linecap="round"
+  />
+  <!-- Right interlocking C -->
+  <path
+    d="M74.4 14.3A21.2 21.2 0 1 0 74.4 41.7"
+    stroke="url(#cc-right-grad)"
+    stroke-width="11.2"
+    stroke-linecap="round"
+  />
+  <!-- Subtle depth highlight at the overlap -->
+  <path
+    d="M44.2 14.3A21.2 21.2 0 0 0 38.6 38.2"
+    stroke="url(#cc-inner-glow)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+</svg>

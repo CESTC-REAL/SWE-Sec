@@ -30,7 +30,17 @@ deployment.
    security fix on *the security constraint, legitimate behavior and existing
    functionality* — refusing every request is not a passing fix. Layout and
    section order are untouched.
-3. **Placeholders** — every benchmark scale number is a placeholder, because
+3. **Visual redesign (China Electronics Cloud)** — the homepage is a new
+   design: the 中国电子云 brand lockup in the header and footer, a
+   cobalt-and-porcelain light mode with an obsidian cyber-slate dark mode,
+   an 11-domain ecosystem grid with category filters (Paperless-ngx,
+   Nextcloud, BookStack, Wiki.js, Gitea, Grafana, OpenProject, Zulip, Ghost,
+   Immich, Jellyfin), and an **Evaluation Metrics** section with 12 metrics
+   in 4 filterable clusters. The theme layer lives in
+   `assets/stylesheets/swesec-cc-theme.css` and the interactive layer in
+   `assets/javascripts/swesec-cc-ui.js`; both are also merged into the shared
+   `extra.css` / `site-data.js` so the inner pages inherit the look.
+4. **Placeholders** — every benchmark scale number is a placeholder, because
    SWE-Sec's own task set does not exist yet:
 
    | token | meaning |
@@ -48,14 +58,14 @@ deployment.
    `*_display` map in `data/homepage_stats.json` carries the value that is
    actually printed, so a per-row number can be filled in without touching
    the numeric map that drives the bar geometry.
-4. **Navigation** — the sidebar is flattened to one level: every second-level
+5. **Navigation** — the sidebar is flattened to one level: every second-level
    entry is gone and each group (Tasks, Run SWE-Sec, Contribute, About) is a
    single direct link.
-5. **Upstream fixes** — two defects inherited from the reference site are
+6. **Upstream fixes** — two defects inherited from the reference site are
    repaired: the task-status page pointed one directory too high at its
    data file (so the section never rendered), and the per-domain/per-status
    counters are now read from a display map instead of a hardcoded token.
-6. **Provenance** — canonical / `og:url` point at this deployment, the site
+7. **Provenance** — canonical / `og:url` point at this deployment, the site
    chrome links to this repository, and links that pin *task code* to a
    specific upstream commit still point at `apexin-ai/ASI-Bench`, where that
    code actually lives. The original owner's Google Analytics block was
@@ -76,6 +86,25 @@ The task catalog and the leaderboard rows still carry the upstream ASI-Bench
 dataset (60 scientific tasks, 26 model combinations). They are the template
 payload — replace `data/task_catalog.json` and
 `data/leaderboard_preview.json` when SWE-Sec's real tasks and runs land.
+The redesigned **Featured Public Tasks** block therefore still lists upstream
+scientific tasks next to the new security domains; it fills itself in once
+`task_catalog.json` carries the SWE-Sec task set.
+
+## Rebuilding
+
+`build_site.py` (also `build_asi_bench_replica.py` in the parent folder)
+regenerates the site from the upstream mirror: branding, navigation flattening,
+placeholders, upstream-link protection. The visual redesign is kept as an
+overlay in `_redesign/` and re-applied on top of every rebuild, so running the
+script never drops the new homepage or the CC theme layer.
+
+```bash
+python3 build_site.py
+```
+
+It reads the upstream mirror from `/tmp/asibench_mirror` and the upstream
+sitemap from `/tmp/asibench_sitemap.xml`; re-download those two before
+running it on a fresh machine.
 
 ## Local preview
 
