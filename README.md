@@ -54,6 +54,15 @@ deployment.
    code actually lives. The original owner's Google Analytics block was
    dropped.
 
+   Two kinds of upstream reference are deliberately kept:
+
+   | reference | kept as | why |
+   |---|---|---|
+   | `github.com/apexin-ai/ASI-Bench/...` | upstream | the pinned task code really is there |
+   | `huggingface.co/datasets/Apexintelligence-AI/ASI-Bench-seed42` | upstream | the pinned dataset / leaderboard space really is there |
+   | `github.com/CESTC-REAL/SWE-Sec` | this repo | site chrome, license, "project repository" |
+   | the *prose* name “SWE-Sec-seed42” | rebranded | it names SWE-Sec's own benchmark set, not the upstream artefact it is currently pinned to |
+
 ## Known placeholders in the content
 
 The task catalog and the leaderboard rows still carry the upstream ASI-Bench
